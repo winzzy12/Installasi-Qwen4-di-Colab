@@ -129,7 +129,9 @@ import secrets
 API_KEY = secrets.token_urlsafe(32)
 print("API key berhasil dibuat. Simpan dengan aman.")
 ```
-
+``` python
+"--api-key", API_KEY
+```
 Jangan tampilkan atau membagikan API key di notebook publik. Variabel
 Python akan hilang jika runtime Colab di-reset. Jika key hilang atau
 runtime baru dimulai, buat key baru lalu gunakan key yang sama untuk
