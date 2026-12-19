@@ -329,6 +329,11 @@ Simpan URL yang muncul. Quick Tunnel menghasilkan URL sementara yang
 dapat berubah ketika tunnel atau runtime dimulai ulang.
 
 ## 12. Tes endpoint melalui URL publik
+Cek context 1M
+
+``` python
+!grep -E "n_slots|n_ctx_slot|load_tensors" /content/llama-server.log | tail -20
+```
 
 Tes health:
 
